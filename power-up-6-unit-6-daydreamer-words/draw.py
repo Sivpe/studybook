@@ -86,14 +86,15 @@ def successful():
     return svg(b)
 
 
-def librarian():
-    b = ground("#D9B98A")
-    b += ('<rect x="28" y="18" width="104" height="60" fill="#8A5A33"/>'
-          '<rect x="34" y="24" width="92" height="22" fill="#5B3A17"/>'
-          '<rect x="38" y="27" width="10" height="16" fill="#E4572E"/><rect x="50" y="27" width="10" height="16" fill="#0052A4"/><rect x="62" y="27" width="10" height="16" fill="#00A84D"/><rect x="76" y="27" width="10" height="16" fill="#EF7C1C"/><rect x="88" y="27" width="10" height="16" fill="#996CAC"/><rect x="100" y="27" width="10" height="16" fill="#F2C230"/><rect x="112" y="27" width="10" height="16" fill="#4FB3E8"/>'
-          '<rect x="34" y="50" width="92" height="22" fill="#5B3A17"/>'
-          '<rect x="42" y="53" width="10" height="16" fill="#0052A4"/><rect x="54" y="53" width="10" height="16" fill="#E4572E"/><rect x="70" y="53" width="10" height="16" fill="#F2C230"/><rect x="82" y="53" width="10" height="16" fill="#996CAC"/><rect x="98" y="53" width="10" height="16" fill="#00A84D"/>')
-    return svg(b)
+def switchoff():
+    b = ground("#3A4767")
+    b += ('<rect x="38" y="16" width="84" height="54" rx="6" fill="#233044"/>'
+          '<rect x="45" y="23" width="70" height="40" rx="3" fill="#2E3A5C"/>'
+          '<path d="M80 32 v12" stroke="#FFC53D" stroke-width="4" stroke-linecap="round"/>'
+          '<path d="M70 38 a13 13 0 1 0 20 0" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round"/>'
+          '<path d="M126 22 l1.6 3.4 3.7 .5 -2.7 2.6 .7 3.7 -3.3 -1.8 -3.3 1.8 .7 -3.7 -2.7 -2.6 3.7 -.5 Z" fill="#FFFFFF" opacity="0.8"/>'
+          '<rect x="72" y="70" width="16" height="6" fill="#5B6B80"/><rect x="58" y="76" width="44" height="6" rx="3" fill="#5B6B80"/>')
+    return svg(b, "#2E3A5C")
 
 
 def technology():
@@ -126,7 +127,7 @@ IMGS = {
     "c5-suggest.svg": suggest(),
     "c6-contact.svg": contact(),
     "c7-successful.svg": successful(),
-    "c8-librarian.svg": librarian(),
+    "c8-switchoff.svg": switchoff(),
     "c9-technology.svg": technology(),
     "c10-neighbourhood.svg": neighbourhood(),
 }
